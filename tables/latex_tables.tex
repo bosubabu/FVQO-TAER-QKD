@@ -1,0 +1,137 @@
+% Auto-generated LaTeX statistical benchmark tables from organic FVQO-TAER outputs
+
+\begin{table}[ht]
+\centering
+\caption{Statistical Summary of QBER}
+\begin{tabular}{lcccc}
+\hline
+Method & Mean & Std. Dev. & 95\% CI & Best-Case \\
+\hline
+DRL-based QKD Routing & 0.1943 & 0.1431 & [0.1744, 0.2143] & 0.0233 \\
+MDI-QKD System & 0.0896 & 0.0335 & [0.0849, 0.0942] & 0.0365 \\
+Variational QKD Model & 0.0666 & 0.0441 & [0.0604, 0.0727] & 0.0178 \\
+Proposed FVQO-TAER & 0.0358 & 0.0134 & [0.0339, 0.0376] & 0.0136 \\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{table}[ht]
+\centering
+\caption{Statistical Summary of KGR}
+\begin{tabular}{lcccc}
+\hline
+Method & Mean & Std. Dev. & 95\% CI & Best-Case \\
+\hline
+DRL-based QKD Routing & 146.39 & 256.28 & [110.65, 182.13] & 1143.00 \\
+MDI-QKD System & 101.25 & 96.11 & [87.84, 114.65] & 390.00 \\
+Variational QKD Model & 377.81 & 328.61 & [331.99, 423.63] & 1326.00 \\
+Proposed FVQO-TAER & 583.31 & 307.10 & [540.49, 626.13] & 1236.00 \\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{table}[ht]
+\centering
+\caption{Statistical Summary of EF}
+\begin{tabular}{lcccc}
+\hline
+Method & Mean & Std. Dev. & 95\% CI & Best-Case \\
+\hline
+DRL-based QKD Routing & 0.6609 & 0.2459 & [0.6267, 0.6952] & 0.9591 \\
+MDI-QKD System & 0.8613 & 0.0477 & [0.8546, 0.8679] & 0.9209 \\
+Variational QKD Model & 0.8778 & 0.0874 & [0.8656, 0.8900] & 0.9675 \\
+Proposed FVQO-TAER & 0.9378 & 0.0235 & [0.9345, 0.9411] & 0.9674 \\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{table}[ht]
+\centering
+\caption{Statistical Summary of RE}
+\begin{tabular}{lcccc}
+\hline
+Method & Mean & Std. Dev. & 95\% CI & Best-Case \\
+\hline
+DRL-based QKD Routing & 0.6007 & 0.2362 & [0.5678, 0.6337] & 0.9006 \\
+MDI-QKD System & 0.7938 & 0.0543 & [0.7863, 0.8014] & 0.8606 \\
+Variational QKD Model & 0.8092 & 0.0874 & [0.7971, 0.8214] & 0.9062 \\
+Proposed FVQO-TAER & 0.8647 & 0.0327 & [0.8601, 0.8692] & 0.9055 \\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{table}[ht]
+\centering
+\caption{Statistical Summary of CO}
+\begin{tabular}{lcccc}
+\hline
+Method & Mean & Std. Dev. & 95\% CI & Best-Case \\
+\hline
+DRL-based QKD Routing & 0.2307 & 0.0458 & [0.2243, 0.2371] & 0.1281 \\
+MDI-QKD System & 0.0787 & 0.0096 & [0.0774, 0.0800] & 0.0618 \\
+Variational QKD Model & 0.0578 & 0.0045 & [0.0572, 0.0584] & 0.0499 \\
+Proposed FVQO-TAER & 0.0930 & 0.0033 & [0.0926, 0.0935] & 0.0836 \\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{table}[ht]
+\centering
+\caption{Statistical Summary of Latency\_ms}
+\begin{tabular}{lcccc}
+\hline
+Method & Mean & Std. Dev. & 95\% CI & Best-Case \\
+\hline
+DRL-based QKD Routing & 14.27 & 9.84 & [12.90, 15.64] & 5.05 \\
+MDI-QKD System & 6.03 & 3.00 & [5.61, 6.45] & 2.64 \\
+Variational QKD Model & 140.71 & 56.50 & [132.83, 148.59] & 70.30 \\
+Proposed FVQO-TAER & 139.37 & 55.37 & [131.65, 147.09] & 88.10 \\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{table}[ht]
+\centering
+\caption{One-Way ANOVA Results Across Evaluated Methods}
+\begin{tabular}{lcccc}
+\hline
+Metric & $F$-Statistic & $df$ & $p$-Value & $\eta^2$ \\
+\hline
+QBER & 159.62 & (3, 796) & 5.361e-81 & 0.3756 \\
+KGR & 143.72 & (3, 796) & 2.039e-74 & 0.3513 \\
+EF & 163.10 & (3, 796) & 2.109e-82 & 0.3807 \\
+RE & 156.95 & (3, 796) & 6.548e-80 & 0.3717 \\
+CO & 2215.88 & (3, 796) & 0.000e+00 & 0.8931 \\
+Latency_ms & 708.39 & (3, 796) & 3.599e-224 & 0.7275 \\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{table}[ht]
+\centering
+\caption{Paired Student's t-Test: Proposed FVQO-TAER vs. Baselines}
+\begin{tabular}{llcccc}
+\hline
+Metric & Baseline & Mean Diff & $t$-Stat & $p$-Value & Cohen's $d_z$ \\
+\hline
+QBER & DRL-based QKD Routing & -0.1586 & -16.10 & 7.057e-38 & -1.138 \\
+QBER & MDI-QKD System & -0.0538 & -26.42 & 5.532e-67 & -1.868 \\
+QBER & Variational QKD Model & -0.0308 & -10.85 & 7.664e-22 & -0.767 \\
+KGR & DRL-based QKD Routing & 436.9200 & 21.89 & 7.091e-55 & 1.548 \\
+KGR & MDI-QKD System & 482.0650 & 27.38 & 2.034e-69 & 1.936 \\
+KGR & Variational QKD Model & 205.5000 & 12.00 & 2.614e-25 & 0.848 \\
+EF & DRL-based QKD Routing & 0.2769 & 16.30 & 1.697e-38 & 1.152 \\
+EF & MDI-QKD System & 0.0766 & 26.27 & 1.329e-66 & 1.858 \\
+EF & Variational QKD Model & 0.0600 & 10.48 & 9.523e-21 & 0.741 \\
+RE & DRL-based QKD Routing & 0.2639 & 16.59 & 2.281e-39 & 1.173 \\
+RE & MDI-QKD System & 0.0708 & 27.09 & 1.093e-68 & 1.916 \\
+RE & Variational QKD Model & 0.0554 & 10.71 & 1.954e-21 & 0.757 \\
+CO & DRL-based QKD Routing & -0.1376 & -42.28 & 2.236e-101 & -2.990 \\
+CO & MDI-QKD System & 0.0143 & 22.40 & 2.672e-56 & 1.584 \\
+CO & Variational QKD Model & 0.0353 & 104.79 & 4.682e-176 & 7.410 \\
+Latency_ms & DRL-based QKD Routing & 125.1042 & 36.28 & 1.130e-89 & 2.566 \\
+Latency_ms & MDI-QKD System & 133.3432 & 35.44 & 6.510e-88 & 2.506 \\
+Latency_ms & Variational QKD Model & -1.3393 & -0.44 & 6.587e-01 & -0.031 \\
+\hline
+\end{tabular}
+\end{table}
